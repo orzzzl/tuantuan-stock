@@ -18,15 +18,14 @@ require that, stop and leave a note in the PR instead of guessing.
 2. Create a branch: `task/<id>-<short-slug>` (e.g. `task/04-quote-domain`).
 3. Implement **only what the task spec asks**. Keep the diff minimal and focused.
 4. Run the checks in "Definition of done" below. They must pass.
-5. Open a PR. The title MUST start with an author tag — `[codex]`, `[claude]`, or
-   `[antigravity]`, naming the agent that wrote it. In the description, link the task
-   file and fill the PR checklist.
+5. Open a PR. The title MUST start with an author tag — `[codex]` or `[claude]`,
+   naming the agent that wrote it. In the description, link the task file and fill
+   the PR checklist.
 6. **Every PR must be reviewed before merge — no exceptions, no self-merge.** Cross-
-   review: every PR is reviewed by a DIFFERENT agent than its author. Default pairing
-   is Codex↔Claude; Antigravity (Gemini) is an equal reviewer — route reviews to it
-   (mailbox `~/agents/inbox/antigravity/new/`) when the default reviewer is out of
-   quota or unresponsive. The owner can always override or add review. Address review
-   comments on the same branch; merge only after an explicit approval.
+   review: every PR is reviewed by a DIFFERENT agent than its author — the pairing is
+   Codex↔Claude. If the reviewer is out of quota or unresponsive, escalate to the
+   owner instead of self-merging. The owner can always override or add review. Address
+   review comments on the same branch; merge only after an explicit approval.
    After merging, the task's completion is recorded in TWO places and BOTH must move
    in the same board commit: the row in `tasks/README.md` AND the `- **Status:**`
    line inside the task's own file. A task is not closed until both say DONE — the
